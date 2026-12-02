@@ -1,5 +1,7 @@
 # greenmining
 
+**Read online:** [adam-bouafia.github.io/Mining-Software-Repositories-for-Green-SE](https://adam-bouafia.github.io/Mining-Software-Repositories-for-Green-SE/)
+
 Green mining for microservices repositories.
 
 [![PyPI](https://img.shields.io/pypi/v/greenmining)](https://pypi.org/project/greenmining/)
